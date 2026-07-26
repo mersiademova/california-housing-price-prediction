@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+
+# Dataset files
+data/*.csv
+data/*.zip
+data/*.rar
+data/*.7z
+data/*.tar
+data/*.gz
+!data/README.md
+
+# Generated results
+results/*
+!results/.gitkeep
+!results/README.md
+
+# Generated models
+models/*
+!models/.gitkeep
+!models/README.md
+
+# Test and cache files
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
